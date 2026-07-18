@@ -1,0 +1,235 @@
+.app {
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #38bdf8 0%, #8b5cf6 100%);
+}
+
+.title {
+  color: white;
+  font-size: 40px;
+  font-weight: 800;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  margin-bottom: 24px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  max-width: 420px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 999px;
+  font-size: 16px;
+  outline: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.search-btn {
+  padding: 16px 28px;
+  border: none;
+  border-radius: 999px;
+  background: #fbbf24;
+  color: #7c2d12;
+  font-weight: 800;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.15s ease;
+}
+
+.search-btn:hover {
+  transform: scale(1.05);
+}
+
+.status {
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.status.error {
+  color: #fee2e2;
+}
+
+.weather-card {
+  background: white;
+  border-radius: 28px;
+  padding: 32px 40px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  margin-top: 10px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.weather-card h2 {
+  margin: 0 0 4px;
+  color: #1e1b4b;
+}
+
+.weather-icon {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.weather-desc {
+  color: #6b7280;
+  font-size: 15px;
+  margin: 4px 0 0;
+}
+
+.temp {
+  font-size: 56px;
+  font-weight: 800;
+  margin: 8px 0 0;
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.feels-like {
+  color: #9ca3af;
+  font-size: 13px;
+  margin-top: 0;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.metric {
+  background: #f3f4f6;
+  border-radius: 12px;
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.metric-label {
+  font-size: 11px;
+  color: #9ca3af;
+  text-transform: uppercase;
+}
+
+.metric-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1e1b4b;
+}
+
+.sky {
+  width: 100%;
+  max-width: 420px;
+  height: 80px;
+  position: relative;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.sun {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  background: radial-gradient(circle, #fde047, #fbbf24);
+  box-shadow: 0 0 30px 10px rgba(251, 191, 36, 0.6);
+  transition: left 0.6s ease, background 0.6s ease, box-shadow 0.6s ease;
+}
+
+.sun.moon {
+  left: calc(100% - 60px);
+  background: radial-gradient(circle, #e2e8f0, #94a3b8);
+  box-shadow: 0 0 30px 10px rgba(148, 163, 184, 0.5);
+}
+ .history {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+   justify-content: center;
+   margin-bottom: 20px;
+   max-width: 420px;
+ }
+
+ .history-btn {
+   background: rgba(255, 255, 255, 0.25);
+   border: 1px solid rgba(255, 255, 255, 0.5);
+   color: white;
+   border-radius: 999px;
+   padding: 6px 16px;
+   font-size: 13px;
+   cursor: pointer;
+ }
+
+ .history-btn:hover {
+   background: rgba(255, 255, 255, 0.4);
+ }
+
+ .forecast {
+   display: grid;
+   grid-template-columns: repeat(5, 1fr);
+   gap: 8px;
+   width: 100%;
+   max-width: 420px;
+   margin-top: 16px;
+ }
+
+ .day-card {
+   background: white;
+   border-radius: 14px;
+   padding: 12px 6px;
+   text-align: center;
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+ }
+
+ .day-name {
+   font-size: 11px;
+   color: #9ca3af;
+   text-transform: capitalize;
+ }
+
+ .day-icon {
+   font-size: 22px;
+   margin: 6px 0;
+ }
+
+ .day-temps {
+   font-size: 13px;
+   font-weight: 700;
+ }
+
+ .day-max {
+   color: #1e1b4b;
+ }
+
+ .day-min {
+   color: #9ca3af;
+   margin-left: 4px;
+ }
+
+ .day-desc {
+   font-size: 9px;
+   color: #9ca3af;
+   margin-top: 4px;
+   min-height: 22px;
+ }
